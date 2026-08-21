@@ -1,0 +1,44 @@
+HuntBox Burp Extension License Agreement
+
+Copyright (c) 2026 HuntBox. All rights reserved.
+
+1. GRANT OF USE
+
+The source code for this Burp extension is provided publicly solely for
+purposes of transparency, security auditing, and verification by users.
+Registered users of HuntBox (huntbox.io) are granted a personal, non-exclusive,
+non-transferable right to download, compile, and run this extension within
+Burp Suite for the sole purpose of integrating with the HuntBox platform.
+
+2. RESTRICTIONS
+
+You may not:
+- Modify or create derivative works of this extension to interface with any
+  service other than HuntBox.
+- Redistribute modified versions of this extension publicly without explicit
+  written permission.
+
+3. HUNTBOX SERVICES
+
+This extension may communicate with HuntBox services and APIs. Access to and
+use of those services is subject to the applicable HuntBox terms and policies.
+
+You may not use this extension, its source code, or any information obtained
+from the extension to attack, exploit, disrupt, overload, bypass security
+controls, or gain unauthorized access to HuntBox services, APIs, systems, or
+data.
+
+Security research or vulnerability testing against HuntBox services must be
+authorized by HuntBox or conducted in accordance with any applicable HuntBox
+security disclosure or bug bounty program.
+
+4. UPDATES AND MODIFICATIONS
+
+HuntBox reserves the right to modify, update, or replace these terms at any time
+by publishing a revised version within the official repository. Continued use
+or download of the extension constitutes your acceptance of the updated terms.
+
+5. NO WARRANTIES
+
+THIS EXTENSION IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED.
